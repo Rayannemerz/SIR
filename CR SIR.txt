@@ -1,0 +1,43 @@
+CR SIR
+
+En Priorité pour la semaine prochaine:
+
+Numéroter les lesions avec segmentation 1 valeur par lésion
+Comparer 18 et 26 sur des vraies masques
+Validé les descripteurs regarder du coté des élongateurs
+Associé une valeur à un descripteur à un mot et pas que des données tabulaires -> générer une description
+Comment faire pour décider sur des tranches 2D 
+caractériser des générateur, véracité anatomique (texte et fichier généré) analyse des résultats produits
+
+Détail Réunion :
+
+Partie Lucas :
+Simulation en 3D
+Vérifier comment les pixels sont calculer
+exemple de comment on passe de sphere théorique à un masque pixelisé. Où sont les 1 et 0.
+Comment s'est fait passage en 2D et en 3D?
+Montrer forme discrète avec discontinuité sur le bord et afficher le maillage 
+Mesh surface area rajoute quoi ? 
+Essayer de rester en volume
+faire une moyenne interprétable
+
+Partie Rayanne :
+Consensus masque à déterminer
+Faire les traces des étiquetages par ordre décroissant
+Créer un nouveau masque qui à 1 valeur pour chaque volume
+Push les résultats .csv sur le GitHub 
+Créer le masque avec les labels pour chaque possibilité 6/18/26
+Trade off à faire en permissif et en
+Assigner label à chaque région
+repérer grand écart entre 6 et 26 pour trancher 
+Le 6 crée des contraintes non connexe à éviter
+Comparaison valeur médiane du data set
+
+Partie Suraj/Deyanne :
+faire une branche résultat
+Vérifier colonnes du tableau
+ellipsoïde angle varie sur le plan axial sur chaque plan
+26 1 composante connexe et en 6 2
+Lire la littérature pour confirmer (v18, v26 utilisé)
+
+Carte de segmentation des volumes 
