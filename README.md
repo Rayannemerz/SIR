@@ -1,6 +1,7 @@
 # SIR
 
-Pensez à mettre le fichier examen.csv (du répertoire SIR-donnée)  dans le même répertoire avant de run. Mettre la ligne 7  en BASE_DIR = "." au lieu de BASE_DIR = ".."
+Pensez à mettre le fichier examen.csv (du répertoire SIR-donnée)  dans le même répertoire avant de run. Mettre la ligne 7  en BASE_DIR = "." au lieu de BASE_DIR = ".." 
+Le but est d'être cohérent avec l'organisation de votre répertoire
 
 collect.py : audite les masques, compare cc3d vs SciPy en connexités 18 et 26. (masques complets+ changements)
 
