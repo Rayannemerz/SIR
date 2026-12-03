@@ -1,6 +1,6 @@
 # SIR
 
-Pensez à mettre le fichier examen.csv dans le dossier
+Pensez à mettre le fichier examen.csv (du répertoire SIR-donnée)  dans le même répertoire avant de run.
 
 collect.py : audite les masques, compare cc3d vs SciPy en connexités 18 et 26. (masques complets+ changements)
 
