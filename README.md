@@ -1,4 +1,7 @@
 # SIR
+
+Pensez à mettre le fichier examen.csv dans le dossier
+
 collect.py : audite les masques, compare cc3d vs SciPy en connexités 18 et 26. (masques complets+ changements)
 
 Génère : comparaison_connexite.csv
